@@ -7,4 +7,4 @@ resources:
 images:
 - name: api
   newName: ghcr.io/ismailkavsitli/plateforme-devops
-  newTag: fd1a6b89
+  newTag: 608a001d
